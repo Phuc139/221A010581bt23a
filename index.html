@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 23a - Kiểm tra tốc độ phản xạ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>TRÒ CHƠI PHẢN XẠ CLICK CHUỘT</h2>
+        
+        <div class="controls">
+            <label for="timeSelect">Thời gian:</label>
+            <select id="timeSelect">
+                <option value="10">10 giây</option>
+                <option value="20">20 giây</option>
+                <option value="30">30 giây</option>
+            </select>
+
+            <button id="btnStart">Bắt đầu chơi</button>
+            <button id="btnBg">Đổi màu nền</button>
+            <button id="btnPlayer">Người chơi</button>
+        </div>
+
+        <div class="info-board">
+            <p>Thời gian còn lại: <span id="timeDisplay">10</span> giây</p>
+            <p>Điểm số: <span id="scoreDisplay">0</span></p>
+        </div>
+
+        <div id="gameArea">
+            <div id="target"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
